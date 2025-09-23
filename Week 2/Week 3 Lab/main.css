@@ -1,11 +1,70 @@
 header {
     text-align: center;
-    background-color: red;
+    background-color: lightblue;
     color: white;
 }
 
 #customfooter {
     text-align: center;
-    background-color: blue;
+    background-color: lightblue;
     color: black;
 }
+
+#first {
+    color: green;
+}
+
+.second {
+    color: orangered;
+}
+
+.element {
+    float: left;
+    margin-right: 20px;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.skill {
+    width: 360px;
+    background-color: aqua;
+}
+
+.project-item {
+    width: 360px;
+    background-color: orangered;
+    float: left;
+    margin-right: 20px;
+    color: white;
+}
+
+
+
+@media (max-width: 600px) {
+    /*  based off some code here */
+
+    body {
+       /* font-size: 80px; */
+
+    background-color: pink;
+    }
+}
+
+@media (min-width: 650px) {
+
+}
+
+
+
+
+/*
+QUICK TASK:
+- > ONLY FROM  (650px - 800px)
+
+--> Make (background color) in the (body ---> pink))
+
+--> min-width & max-width
